@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مدارس سبل النهج الدولية — International Approach Schools · عمّان</title>
+<meta name="description" content="مدرسة خاصة في عمّان تجمع المنهاج الوطني والبرنامج الدولي، وتُدرّس اللغة الألمانية لجميع المراحل. حرم مستقل، تعليم مختلط للبنين والبنات. سجّل الآن.">
+<meta name="theme-color" content="#071426">
+<link rel="canonical" href="./">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_JO">
+<meta property="og:site_name" content="مدارس سبل النهج الدولية">
+<meta property="og:title" content="مدارس سبل النهج الدولية — International Approach Schools">
+<meta property="og:description" content="وطني · دولي · بنين وبنات. تُدرَّس اللغة الألمانية لجميع المراحل. عمّان، الأردن.">
+<meta property="og:image" content="assets/brand-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%230E2A5C'/%3E%3Ccircle cx='32' cy='32' r='23.5' fill='none' stroke='%23C6A044' stroke-width='1.6'/%3E%3Ctext x='32' y='39.5' font-family='Helvetica,Arial,sans-serif' font-size='17' font-weight='600' letter-spacing='.6' fill='%23FBFAF7' text-anchor='middle'%3EIAS%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&family=Reem+Kufi:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============ tokens ============ */
+:root{
+  --navy-900:#071426;
+  --navy-800:#0A1E3E;
+  --navy-700:#0E2A5C;
+  --navy-500:#1B4396;
+  --red:#C0161C;
+  --gold:#C6A044;
+  --stone:#EDE7DB;
+  --stone-2:#DDD3C1;
+  --stone-3:#CFC3AC;
+  --ink:#191A17;
+  --ink-soft:#4C4E48;
+  --white:#FBFAF7;
+
+  --f-dis:"Reem Kufi",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans Arabic",system-ui,sans-serif;
+  --f-lat:"Jost",system-ui,sans-serif;
+
+  --pad:clamp(1.15rem,5vw,2.5rem);
+  --gut:min(1200px,100%);
+  --sec:clamp(4.25rem,11vw,8.5rem);
+  --hdr-h:64px;
+}
+
+/* ============ reset ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr-h) + 12px)}
+body{
+  margin:0;
+  overflow-x:hidden;
+  background:var(--stone);
+  color:var(--ink);
+  font-family:var(--f-body);
+  font-weight:400;
+  font-size:clamp(1rem,.95rem + .35vw,1.1rem);
+  line-height:1.95;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+}
+img,iframe{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,figure,blockquote{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:3px;border-radius:2px}
+
+/* ============ layout ============ */
+.wrap{width:var(--gut);margin-inline:auto;padding-inline:var(--pad)}
+.band-sec{padding-block:var(--sec)}
+.on-navy{background:var(--navy-900);color:var(--white)}
+.on-navy-mid{background:var(--navy-800);color:var(--white)}
+.on-stone{background:var(--stone);color:var(--ink)}
+
+/* ============ type ============ */
+.dis{font-family:var(--f-dis);font-weight:600;line-height:1.24;letter-spacing:0}
+.lat{font-family:var(--f-lat);font-weight:300;letter-spacing:.16em;text-transform:uppercase;direction:ltr;unicode-bidi:isolate}
+
+.eyebrow{
+  display:flex;align-items:center;gap:.7rem;
+  font-family:var(--f-lat);font-size:.66rem;font-weight:400;
+  letter-spacing:.3em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:1rem;
+  direction:ltr;justify-content:flex-end;
+}
+.on-stone .eyebrow{color:#8A6D18}
+.eyebrow::after{content:"";flex:0 0 34px;height:2px;background:var(--red);order:-1}
+
+.h2{font-family:var(--f-dis);font-weight:600;font-size:clamp(1.85rem,5.6vw,3.25rem);line-height:1.3;letter-spacing:0}
+.h3{font-family:var(--f-dis);font-weight:600;font-size:clamp(1.2rem,3.2vw,1.5rem);line-height:1.45}
+.lede{font-size:clamp(1.02rem,.95rem + .6vw,1.28rem);line-height:1.95;font-weight:300;max-width:62ch}
+.muted{color:var(--ink-soft)}
+.on-navy .muted,.on-navy-mid .muted{color:#A9B6C9}
+.num{font-variant-numeric:lining-nums tabular-nums;direction:ltr;unicode-bidi:isolate;display:inline-block}
+
+/* ============ buttons ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:52px;padding:.85rem 1.6rem;
+  font-family:var(--f-body);font-size:1rem;font-weight:600;line-height:1;
+  border-radius:2px;position:relative;overflow:hidden;
+  transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s ease,background-color .3s ease,color .3s ease;
+  will-change:transform;
+}
+.btn svg{flex:0 0 auto}
+.btn--go{background:var(--red);color:#fff;box-shadow:0 8px 24px -12px rgba(192,22,28,.9)}
+.btn--go:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(192,22,28,.95)}
+.btn--ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 1px rgba(198,160,68,.55)}
+.btn--ghost:hover{transform:translateY(-2px);background:rgba(198,160,68,.12)}
+.btn--ink{background:var(--navy-700);color:var(--white)}
+.btn--ink:hover{transform:translateY(-2px);background:var(--navy-500)}
+.btn--sm{min-height:44px;padding:.6rem 1.05rem;font-size:.875rem}
+
+/* ============ header ============ */
+.hdr{
+  position:fixed;inset-block-start:0;inset-inline:0;z-index:70;
+  background:rgba(7,20,38,.86);
+  -webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);
+  border-block-end:1px solid rgba(198,160,68,.22);
+  transition:padding .35s ease,background-color .35s ease;
+  padding-block:.65rem;
+}
+.hdr.is-scrolled{padding-block:.3rem;background:rgba(7,20,38,.96);box-shadow:0 10px 30px -18px #000}
+.hdr__in{display:flex;align-items:center;gap:1rem}
+
+.mark{display:flex;align-items:center;gap:.6rem;min-height:44px;color:var(--white)}
+.crest{
+  flex:0 0 auto;width:38px;height:38px;border-radius:9px;
+  background:linear-gradient(150deg,var(--navy-700),var(--navy-900));
+  display:grid;place-items:center;position:relative;
+  box-shadow:inset 0 0 0 1px rgba(198,160,68,.6);
+}
+.crest::after{content:"";position:absolute;inset:4px;border:1px solid rgba(198,160,68,.42);border-radius:50%}
+.crest span{font-family:var(--f-lat);font-size:.55rem;font-weight:500;letter-spacing:.06em;color:var(--white);direction:ltr}
+.mark__txt{display:flex;flex-direction:column;gap:1px;min-width:0}
+.mark__ar{font-family:var(--f-dis);font-weight:600;font-size:.95rem;line-height:1.2;white-space:nowrap}
+.mark__en{font-family:var(--f-lat);font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);direction:ltr;white-space:nowrap}
+
+.nav{display:none}
+.nav a{position:relative;padding:.4rem .1rem;font-size:.94rem;font-weight:400;color:#C7D2E2;transition:color .25s ease}
+.nav a::after{content:"";position:absolute;inset-block-end:0;inset-inline:0;height:1.5px;background:var(--gold);transform:scaleX(0);transform-origin:inline-end;transition:transform .35s cubic-bezier(.2,.7,.3,1)}
+.nav a:hover{color:#fff}
+.nav a:hover::after{transform:scaleX(1);transform-origin:inline-start}
+.hdr__cta{margin-inline-start:auto}
+.hdr .btn--sm{display:none}
+
+.burger{
+  margin-inline-start:auto;width:46px;height:46px;display:grid;place-items:center;
+  border:1px solid rgba(198,160,68,.4);border-radius:3px;
+}
+.burger i{display:block;width:19px;height:1.5px;background:var(--white);transition:transform .35s cubic-bezier(.2,.7,.3,1),opacity .2s ease}
+.burger i + i{margin-top:5px}
+body.menu-open .burger i:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+body.menu-open .burger i:nth-child(2){opacity:0}
+body.menu-open .burger i:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+.drawer{
+  position:fixed;inset:0;z-index:60;background:var(--navy-900);
+  display:flex;flex-direction:column;justify-content:center;gap:.35rem;
+  padding:var(--hdr-h) var(--pad) 2rem;
+  opacity:0;visibility:hidden;transform:translateY(-10px);
+  transition:opacity .35s ease,transform .4s cubic-bezier(.2,.7,.3,1),visibility .35s;
+}
+body.menu-open{overflow:hidden}
+body.menu-open .drawer{opacity:1;visibility:visible;transform:none}
+.drawer a{
+  font-family:var(--f-dis);font-weight:500;font-size:clamp(1.5rem,7vw,2rem);
+  color:var(--white);padding-block:.5rem;
+  border-block-end:1px solid rgba(255,255,255,.09);
+}
+.drawer .drawer__go{margin-top:1.6rem;border:0}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;background:var(--navy-900);color:var(--white);overflow:hidden;
+  padding-block:calc(var(--hdr-h) + clamp(3.2rem,13vw,7rem)) 0;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(120% 78% at 78% 4%,rgba(27,67,150,.55),transparent 62%),
+    radial-gradient(90% 60% at 8% 96%,rgba(198,160,68,.10),transparent 65%);
+}
+.hero::after{
+  content:"";position:absolute;inset-block:0;inset-inline-start:0;width:100%;pointer-events:none;
+  background-image:linear-gradient(to left,rgba(198,160,68,.075) 1px,transparent 1px);
+  background-size:calc(100% / 6) 100%;
+  opacity:.85;
+}
+.hero__in{position:relative;z-index:2}
+.hero__place{
+  font-family:var(--f-lat);font-size:.66rem;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--gold);display:flex;align-items:center;gap:.6rem;direction:ltr;justify-content:flex-end;
+}
+.hero__place::after{content:"";width:30px;height:1px;background:var(--gold);opacity:.6;order:-1}
+
+.hero h1{
+  font-family:var(--f-dis);font-weight:700;
+  font-size:clamp(2.6rem,13.2vw,6.4rem);
+  line-height:1.14;letter-spacing:-.005em;
+  margin-block:clamp(1rem,3vw,1.6rem) 0;
+  text-wrap:balance;
+}
+.hero h1 span{display:block}
+.hero h1 .l2{color:#EBD9A6}
+.hero__en{
+  margin-top:clamp(.85rem,2.4vw,1.2rem);padding-top:clamp(.85rem,2.4vw,1.2rem);
+  border-block-start:1px solid rgba(198,160,68,.32);
+  font-family:var(--f-lat);font-weight:300;
+  font-size:clamp(.72rem,2.7vw,1.05rem);letter-spacing:.28em;text-transform:uppercase;
+  color:#C9D6E8;direction:ltr;text-align:right;
+}
+.hero__lede{margin-top:clamp(1.6rem,4.5vw,2.2rem);color:#CBD6E6;font-weight:300;max-width:46ch}
+.hero__acts{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:clamp(1.5rem,4vw,2rem)}
+.hero__acts .btn{flex:1 1 auto;min-width:150px}
+
+.hero__rate{
+  display:inline-flex;align-items:center;gap:.55rem;flex-wrap:wrap;
+  margin-top:clamp(1.6rem,4vw,2.2rem);padding-block-end:clamp(2.6rem,7vw,4rem);
+  font-size:.82rem;color:#9FADC1;
+}
+.hero__rate b{
+  font-family:var(--f-lat);font-weight:500;font-size:1.02rem;color:var(--gold);
+  letter-spacing:.02em;direction:ltr;
+}
+.hero__stars{color:var(--gold);letter-spacing:.12em;font-size:.78rem}
+
+/* --- signature: the red band from the rooftop sign --- */
+.sign-band{
+  position:relative;z-index:2;background:var(--red);color:#fff;
+  padding-block:clamp(.85rem,2.6vw,1.15rem);
+  overflow:hidden;
+}
+.sign-band__in{
+  display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+  gap:clamp(.6rem,3vw,1.6rem);
+  font-family:var(--f-dis);font-weight:500;
+  font-size:clamp(.94rem,3.6vw,1.35rem);letter-spacing:.02em;line-height:1.5;
+  text-align:center;
+}
+.sign-band__in i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.72);flex:0 0 auto}
+.sign-band::before,.sign-band::after{
+  content:"";position:absolute;inset-inline:0;height:2px;
+}
+.sign-band::before{inset-block-start:0;background:rgba(0,0,0,.22)}
+.sign-band::after{inset-block-end:0;background:var(--gold);opacity:.75}
+
+/* ============ about ============ */
+.about{display:grid;gap:clamp(2rem,6vw,3.5rem)}
+.about__body p + p{margin-top:1.15rem}
+.about__fig{position:relative;margin:0}
+.about__fig img{
+  width:100%;aspect-ratio:4/3;object-fit:cover;
+  border-radius:2px;
+  box-shadow:0 26px 50px -34px rgba(7,20,38,.75);
+}
+.about__fig figcaption{
+  margin-top:.7rem;font-size:.75rem;letter-spacing:.02em;color:var(--ink-soft);
+  display:flex;align-items:center;gap:.5rem;
+}
+.about__fig figcaption::after{content:"";flex:1 1 auto;height:1px;background:var(--stone-3);order:2}
+
+.facts{
+  display:grid;gap:1px;background:var(--stone-3);
+  margin-top:clamp(2.2rem,6vw,3.2rem);border-block:1px solid var(--stone-3);
+}
+.facts li{background:var(--stone);padding:1.35rem clamp(.2rem,2vw,1.4rem)}
+.facts .k{
+  font-family:var(--f-lat);font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;
+  color:#8A6D18;display:block;margin-bottom:.4rem;direction:ltr;text-align:right;
+}
+.facts .v{font-family:var(--f-dis);font-weight:600;font-size:clamp(1.05rem,3.4vw,1.3rem);line-height:1.4;display:block}
+
+/* ============ programmes ============ */
+.grp{margin-top:clamp(2.2rem,7vw,3.25rem)}
+.grp + .grp{margin-top:clamp(3rem,9vw,5rem)}
+.grp__hd{
+  display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  padding-block-end:.9rem;margin-block-end:clamp(1.4rem,4vw,2rem);
+  border-block-end:1px solid rgba(198,160,68,.3);
+}
+.grp__hd h3{font-family:var(--f-dis);font-weight:600;font-size:clamp(1.15rem,4vw,1.5rem);margin:0}
+.grp__hd span{
+  font-family:var(--f-lat);font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--gold);direction:ltr;white-space:nowrap;
+}
+.cards{display:grid;gap:clamp(.85rem,2.5vw,1.15rem)}
+
+.card{
+  position:relative;background:var(--navy-800);
+  padding:clamp(1.5rem,5vw,2rem);
+  border-radius:2px;overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);
+  transition:transform .45s cubic-bezier(.2,.7,.3,1),box-shadow .45s ease,background-color .45s ease;
+}
+.card::before{
+  content:"";position:absolute;inset-block:0;inset-inline-start:0;width:3px;
+  background:var(--gold);transform:scaleY(0);transform-origin:top;
+  transition:transform .5s cubic-bezier(.2,.7,.3,1);
+}
+.card:hover{transform:translateY(-4px);background:#0C2249;box-shadow:inset 0 0 0 1px rgba(198,160,68,.34),0 22px 40px -30px #000}
+.card:hover::before{transform:scaleY(1)}
+.card h4{font-family:var(--f-dis);font-weight:600;font-size:clamp(1.12rem,3.6vw,1.32rem);line-height:1.42;margin:0 0 .6rem}
+.card p{margin:0;font-size:.955rem;font-weight:300;line-height:1.9;color:#B3C0D2}
+.card__tag{
+  display:inline-flex;align-items:center;gap:.45rem;margin-block-end:1rem;
+  font-family:var(--f-lat);font-size:.575rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);direction:ltr;
+}
+.card__tag::before{content:"";width:16px;height:1px;background:currentColor;opacity:.7}
+/* stage progression: the rule grows — the stages really are a sequence */
+.card--s1 .card__tag::before{width:12px}
+.card--s2 .card__tag::before{width:26px}
+.card--s3 .card__tag::before{width:42px}
+
+.flagbar{display:flex;width:34px;height:22px;margin-block-end:1rem;border-radius:2px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.16)}
+.flagbar i{flex:1}
+.flagbar i:nth-child(1){background:#101010}
+.flagbar i:nth-child(2){background:#C0161C}
+.flagbar i:nth-child(3){background:#C6A044}
+
+/* ============ ceremony break ============ */
+.break{position:relative;overflow:hidden;background:var(--navy-900);isolation:isolate}
+.break__media{position:absolute;inset:-8% 0;z-index:-2}
+.break__media img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.break::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(to bottom,rgba(7,20,38,.72),rgba(7,20,38,.62) 45%,rgba(7,20,38,.88));
+}
+.break__in{padding-block:clamp(5rem,18vw,9rem);text-align:center;color:var(--white)}
+.break__in p{
+  font-family:var(--f-dis);font-weight:500;
+  font-size:clamp(1.35rem,5.6vw,2.6rem);line-height:1.55;
+  max-width:22ch;margin-inline:auto;text-wrap:balance;
+}
+.break__in span{
+  display:block;margin-top:1.15rem;font-family:var(--f-lat);
+  font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);direction:ltr;
+}
+
+/* ============ gallery ============ */
+.gal{display:grid;gap:clamp(.7rem,2.2vw,1rem);margin-top:clamp(1.8rem,5vw,2.6rem)}
+.tile{position:relative;overflow:hidden;border-radius:2px;background:var(--stone-2);margin:0}
+.tile img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 1.5s cubic-bezier(.16,.8,.28,1)}
+.tile.is-in img{transform:scale(1)}
+.tile:hover img{transform:scale(1.05)}
+.tile--tall img{aspect-ratio:3/4}
+.tile--wide img{aspect-ratio:16/9}
+.tile--band img{aspect-ratio:1280/474}
+.tile figcaption{
+  position:absolute;inset-block-end:0;inset-inline:0;
+  padding:1.6rem 1rem .8rem;
+  font-size:.76rem;color:#fff;letter-spacing:.02em;
+  background:linear-gradient(to top,rgba(7,20,38,.86),transparent);
+}
+
+/* ============ visit ============ */
+.visit{display:grid;gap:clamp(1.8rem,5vw,2.75rem)}
+.hours{border-block-start:1px solid var(--stone-3)}
+.hours li{
+  display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  padding-block:.95rem;border-block-end:1px solid var(--stone-3);
+}
+.hours .d{font-weight:500;font-size:.98rem}
+.hours .t{
+  font-family:var(--f-body);font-size:.9rem;letter-spacing:.02em;color:var(--ink-soft);
+  white-space:nowrap;text-align:start;direction:rtl;
+  font-variant-numeric:lining-nums tabular-nums;
+}
+.hours li.is-shut .t{color:var(--red);font-weight:500}
+.addr{display:flex;gap:.65rem;align-items:flex-start;margin-top:1.5rem;font-size:.95rem;color:var(--ink-soft)}
+.addr svg{flex:0 0 auto;margin-top:.42rem;color:var(--red)}
+.mapbox{
+  position:relative;border-radius:2px;overflow:hidden;
+  background:var(--stone-2);box-shadow:0 26px 50px -36px rgba(7,20,38,.7);
+}
+.mapbox iframe{width:100%;height:clamp(260px,58vw,400px);border:0;display:block;filter:saturate(.85) contrast(1.03)}
+
+/* ============ enrol ============ */
+.enrol{position:relative;overflow:hidden;background:var(--navy-700)}
+.enrol::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(100% 80% at 82% 0%,rgba(27,67,150,.75),transparent 60%),linear-gradient(to bottom,transparent,rgba(7,20,38,.6));
+}
+.enrol__in{position:relative;z-index:2;text-align:center}
+.enrol h2{margin-inline:auto;max-width:18ch;text-wrap:balance}
+.enrol .eyebrow{justify-content:center}
+.enrol p{margin-inline:auto;margin-top:1.1rem;max-width:44ch;color:#C6D2E4;font-weight:300}
+.enrol__acts{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:clamp(1.7rem,5vw,2.3rem)}
+.enrol__acts .btn{flex:1 1 auto;min-width:180px;max-width:340px}
+.enrol__note{
+  margin-top:1.4rem;font-size:.78rem;color:#93A2B8;letter-spacing:.02em;
+  display:flex;align-items:center;justify-content:center;gap:.5rem;flex-wrap:wrap;
+}
+
+/* ============ footer ============ */
+.ft{background:var(--navy-900);color:#8E9DB2;padding-block:clamp(2.75rem,8vw,4rem) 2rem;border-block-start:1px solid rgba(198,160,68,.2)}
+.ft__top{display:grid;gap:2rem}
+.ft__nav{display:flex;flex-wrap:wrap;gap:0 1.4rem;font-size:.9rem}
+.ft__nav a{display:inline-flex;align-items:center;min-height:44px;transition:color .25s ease}
+.ft__nav a:hover{color:var(--gold)}
+.ft__contact{display:flex;flex-direction:column;font-size:.92rem}
+.ft__contact a{display:inline-flex;align-items:center;min-height:44px}
+.ft__contact a:hover{color:var(--gold)}
+.ft__contact .num{font-family:var(--f-lat);letter-spacing:.05em}
+.ft__btm{
+  margin-top:clamp(2.2rem,6vw,3rem);padding-top:1.5rem;
+  border-block-start:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;align-items:center;justify-content:space-between;
+  font-size:.78rem;
+}
+.ft__btm .demo a{color:var(--gold);border-block-end:1px solid rgba(198,160,68,.45);padding-block-end:1px;transition:color .25s ease}
+.ft__btm .demo a:hover{color:#EBD9A6}
+
+/* ============ floating whatsapp ============ */
+.fab{
+  position:fixed;inset-block-end:max(1rem,env(safe-area-inset-bottom));
+  inset-inline-end:1rem;z-index:65;
+  width:56px;height:56px;border-radius:50%;
+  background:#1FA855;color:#fff;display:grid;place-items:center;
+  box-shadow:0 12px 28px -10px rgba(31,168,85,.75),0 0 0 1px rgba(255,255,255,.14) inset;
+  transform:translateY(20px) scale(.85);opacity:0;pointer-events:none;
+  transition:transform .45s cubic-bezier(.2,.7,.3,1),opacity .35s ease;
+}
+.fab.is-on{transform:none;opacity:1;pointer-events:auto}
+body.menu-open .fab{opacity:0;pointer-events:none}
+
+/* ============ reveal ============ */
+[data-rv]{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.3,1)}
+[data-rv].is-in{opacity:1;transform:none}
+[data-rv-d="1"]{transition-delay:.08s}
+[data-rv-d="2"]{transition-delay:.16s}
+[data-rv-d="3"]{transition-delay:.24s}
+
+.hero__in > *{animation:rise .95s cubic-bezier(.2,.7,.3,1) both}
+.hero__in > *:nth-child(1){animation-delay:.05s}
+.hero__in > *:nth-child(2){animation-delay:.15s}
+.hero__in > *:nth-child(3){animation-delay:.25s}
+.hero__in > *:nth-child(4){animation-delay:.35s}
+.hero__in > *:nth-child(5){animation-delay:.45s}
+.hero__in > *:nth-child(6){animation-delay:.55s}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.sign-band__in{animation:fade 1s ease .6s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* ============ breakpoints ============ */
+@media (min-width:600px){
+  .facts{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .tile--band{grid-column:1 / -1}
+  .ft__top{grid-template-columns:1fr auto}
+  .hero__acts .btn{flex:0 1 auto}
+}
+@media (min-width:900px){
+  :root{--hdr-h:76px}
+  .hdr{padding-block:1rem}
+  .hdr.is-scrolled{padding-block:.5rem}
+  .crest{width:44px;height:44px}
+  .mark__ar{font-size:1.08rem}
+  .mark__en{font-size:.55rem}
+  .burger{display:none}
+  .drawer{display:none}
+  .nav{display:flex;align-items:center;gap:clamp(1.1rem,2.4vw,2rem);margin-inline-start:auto}
+  .hdr__cta{margin-inline-start:0}
+  .hdr .btn--sm{display:inline-flex}
+  .about{grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(2.5rem,5vw,4.5rem)}
+  .cards{grid-template-columns:repeat(3,1fr)}
+  .cards--tracks{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(3,1fr);grid-auto-flow:dense}
+  .tile--tall{grid-row:span 2}
+  .tile--band{grid-column:span 2}
+  .visit{grid-template-columns:.85fr 1.15fr;align-items:start;gap:clamp(2.5rem,5vw,4rem)}
+  .fab{display:none}
+  .hero h1{max-width:14ch}
+}
+
+/* ============ reduced motion ============ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.001ms !important;animation-delay:0ms !important;animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;transition-delay:0ms !important;
+  }
+  [data-rv]{opacity:1 !important;transform:none !important}
+  .hero__in > *{animation:none;opacity:1;transform:none}
+  .sign-band__in{animation:none;opacity:1}
+  .tile img{transform:none !important}
+  .break__media img{transform:none !important}
+  .fab{transform:none;opacity:1;pointer-events:auto}
+}
+</style>
+</head>
+
+<body id="top">
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="mark" href="#top" aria-label="مدارس سبل النهج الدولية — الصفحة الرئيسية">
+      <span class="crest" aria-hidden="true"><span>I.A.S</span></span>
+      <span class="mark__txt">
+        <span class="mark__ar">مدارس سبل النهج الدولية</span>
+        <span class="mark__en">International Approach Schools</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="#about">نبذة</a>
+      <a href="#programmes">المراحل والمسارات</a>
+      <a href="#campus">الحرم</a>
+      <a href="#visit">الزيارة</a>
+    </nav>
+
+    <a class="btn btn--go btn--sm hdr__cta" href="https://wa.me/96265358067" target="_blank" rel="noopener">سجّل الآن</a>
+
+    <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="drawer">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<nav class="drawer" id="drawer" aria-label="القائمة">
+  <a href="#about">نبذة عن المدرسة</a>
+  <a href="#programmes">المراحل والمسارات</a>
+  <a href="#campus">الحرم المدرسي</a>
+  <a href="#visit">المواعيد والموقع</a>
+  <a href="#enrol">التسجيل</a>
+  <a class="btn btn--go drawer__go" href="https://wa.me/96265358067" target="_blank" rel="noopener">استفسر عن التسجيل</a>
+</nav>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero__in">
+      <p class="hero__place">Amman &middot; Jordan</p>
+
+      <h1 class="dis">
+        <span>مدارس</span>
+        <span>سبل النهج</span>
+        <span class="l2">الدولية</span>
+      </h1>
+
+      <p class="hero__en">International Approach Schools</p>
+
+      <p class="hero__lede">
+        مدرسةٌ خاصة في عمّان تجمع المنهاج الوطني والبرنامج الدولي تحت سقفٍ واحد،
+        وتُدرّس اللغة الألمانية لجميع المراحل.
+      </p>
+
+      <div class="hero__acts">
+        <a class="btn btn--go" href="https://wa.me/96265358067" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.13c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.53-3.92-4.67-4.1-.14-.18-1.12-1.49-1.12-2.85s.71-2.02.96-2.3c.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.57.8 1.97.87 2.11.07.14.12.31.02.5-.1.18-.15.3-.29.46-.14.16-.3.36-.43.48-.14.14-.29.29-.13.57.16.27.72 1.19 1.55 1.93 1.07.95 1.97 1.25 2.25 1.39.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.22.61-.13.25.09 1.6.75 1.87.89.27.14.46.2.53.32.07.11.07.65-.17 1.33Z"/></svg>
+          سجّل الآن عبر واتساب
+        </a>
+        <a class="btn btn--ghost" href="tel:+96265358067">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          اتصل بالمدرسة
+        </a>
+      </div>
+
+      <p class="hero__rate">
+        <span class="hero__stars" aria-hidden="true">★★★★☆</span>
+        <b class="num">4.2</b>
+        <span>تقييم المدرسة على خرائط جوجل</span>
+      </p>
+    </div>
+
+    <div class="sign-band" role="note" aria-label="برامج المدرسة">
+      <p class="sign-band__in">
+        <span>وطني</span><i aria-hidden="true"></i>
+        <span>دولي</span><i aria-hidden="true"></i>
+        <span>بنين وبنات</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="band-sec on-stone" id="about">
+    <div class="wrap">
+      <div class="about">
+        <div class="about__body" data-rv>
+          <p class="eyebrow">About the school</p>
+          <h2 class="h2">نهجٌ واضح،<br>ومسارٌ يبدأ من الصف الأول.</h2>
+          <p class="lede" style="margin-top:1.35rem">
+            في مدارس سبل النهج الدولية نؤمن أنّ التعليم الجيّد يبدأ من بيئةٍ منظّمة وآمنة،
+            ومن معلّمٍ يعرف طالبه بالاسم. حرمٌ مدرسيٌّ مستقل في عمّان، بمرافقه وملعبه الرياضي،
+            يستقبل الطلبة والطالبات مرحلةً بعد مرحلة — من الصفوف الأولى حتى يوم التخرّج.
+          </p>
+          <p style="margin-top:1.15rem;color:var(--ink-soft)">
+            نجمع بين المنهاج الوطني الأردني والبرنامج الدولي، ونجعل اللغة الألمانية جزءاً من
+            الخطة الدراسية لجميع المراحل لا نشاطاً على الهامش. هدفنا أن يتخرّج الطالب وهو
+            يملك أساساً أكاديمياً متيناً، وأدواتِ لغةٍ تفتح له أبواباً أوسع.
+          </p>
+        </div>
+
+        <figure class="about__fig" data-rv data-rv-d="1">
+          <img src="assets/campus-facade.jpg" width="1280" height="960" loading="lazy" decoding="async"
+               alt="واجهة مبنى مدارس سبل النهج الدولية في عمّان مع لوحة المدرسة الزرقاء.">
+          <figcaption>الحرم المدرسي — عمّان</figcaption>
+        </figure>
+      </div>
+
+      <ul class="facts" data-rv>
+        <li><span class="k">Curricula</span><span class="v">منهاجان: وطني ودولي</span></li>
+        <li><span class="k">Languages</span><span class="v">الألمانية لجميع المراحل</span></li>
+        <li><span class="k">Students</span><span class="v">تعليم مختلط · بنين وبنات</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PROGRAMMES ============ -->
+  <section class="band-sec on-navy" id="programmes">
+    <div class="wrap">
+      <div data-rv>
+        <p class="eyebrow">Stages &amp; tracks</p>
+        <h2 class="h2">المراحل الدراسية<br>والمسارات الأكاديمية</h2>
+      </div>
+
+      <div class="grp" data-rv>
+        <div class="grp__hd">
+          <h3>المراحل</h3>
+          <span>Stages</span>
+        </div>
+        <div class="cards">
+          <article class="card card--s1" data-rv>
+            <p class="card__tag">Primary</p>
+            <h4>المرحلة الابتدائية</h4>
+            <p>الأساس. مهاراتُ القراءة والكتابة والحساب، وعاداتُ تعلّمٍ تُبنى بهدوءٍ وثبات، مع متابعةٍ قريبة لكلّ طالبٍ على حدة.</p>
+          </article>
+          <article class="card card--s2" data-rv data-rv-d="1">
+            <p class="card__tag">Preparatory</p>
+            <h4>المرحلة الإعدادية</h4>
+            <p>الانتقال. توسيعُ المعرفة وتعميقُ اللغات، وتدريبُ الطالب على الاستقلال في الدراسة وتحمّل مسؤولية تحصيله.</p>
+          </article>
+          <article class="card card--s3" data-rv data-rv-d="2">
+            <p class="card__tag">Secondary</p>
+            <h4>المرحلة الثانوية</h4>
+            <p>الاستعداد. تركيزٌ على التحصيل الأكاديمي وبناءُ ملفٍّ دراسيٍّ يفتح أبواب الجامعات، وصولاً إلى حفل التخرّج.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="grp" data-rv>
+        <div class="grp__hd">
+          <h3>المسارات والبرامج</h3>
+          <span>Tracks</span>
+        </div>
+        <div class="cards cards--tracks">
+          <article class="card" data-rv>
+            <p class="card__tag">National</p>
+            <h4>المنهاج الوطني</h4>
+            <p>المنهاج الأردني، يُدرَّس بمتابعةٍ دقيقة وأساليبِ تدريسٍ حديثة تراعي الفروق بين الطلبة.</p>
+          </article>
+          <article class="card" data-rv data-rv-d="1">
+            <p class="card__tag">International</p>
+            <h4>البرنامج الدولي</h4>
+            <p>مسارٌ دوليٌّ يوسّع أفق الطالب ويهيّئه لبيئاتٍ تعليميةٍ عابرةٍ للحدود، داخل الأردن وخارجه.</p>
+          </article>
+          <article class="card" data-rv data-rv-d="2">
+            <div class="flagbar" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h4>اللغة الألمانية لجميع المراحل</h4>
+            <p>الألمانية عندنا ليست نشاطاً إضافياً، بل جزءٌ من الخطة الدراسية من المرحلة الأولى حتى الثانوية.</p>
+          </article>
+          <article class="card" data-rv data-rv-d="3">
+            <p class="card__tag">Co-educational</p>
+            <h4>تعليم مختلط — بنين وبنات</h4>
+            <p>حرمٌ يستقبل الطلبة والطالبات في بيئةٍ منظّمة، بمعايير رعايةٍ وانضباطٍ واضحة للجميع.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CEREMONY BREAK ============ -->
+  <section class="break" aria-label="حفل التخرّج">
+    <div class="break__media" aria-hidden="true">
+      <img id="pxImg" src="assets/graduation-decor.jpg" width="1280" height="803" loading="lazy" decoding="async"
+           alt="">
+    </div>
+    <div class="wrap break__in" data-rv>
+      <p>كلّ عامٍ ينتهي بمشهدٍ واحد: طالبٌ يعبر المنصّة.</p>
+      <span>Graduation &middot; On campus</span>
+    </div>
+  </section>
+
+  <!-- ============ CAMPUS / GALLERY ============ -->
+  <section class="band-sec on-stone" id="campus">
+    <div class="wrap">
+      <div data-rv>
+        <p class="eyebrow">The campus</p>
+        <h2 class="h2">مبنانا، ولوحتنا،<br>ويوم التخرّج.</h2>
+      </div>
+
+      <div class="gal">
+        <figure class="tile tile--tall" data-rv>
+          <img src="assets/campus-street.jpg" width="1280" height="1585" loading="lazy" decoding="async"
+               alt="مبنى المدرسة من الشارع وعليه اللوحة الزرقاء: وطني - دولي - بنين وبنات.">
+          <figcaption>اللوحة من الشارع — وطني · دولي · بنين وبنات</figcaption>
+        </figure>
+
+        <figure class="tile tile--wide" data-rv data-rv-d="1">
+          <img src="assets/campus-facade.jpg" width="1280" height="960" loading="lazy" decoding="async"
+               alt="واجهة المدرسة ولافتة التسجيل الحمراء على الجدار.">
+          <figcaption>الواجهة وباب الاستقبال</figcaption>
+        </figure>
+
+        <figure class="tile tile--wide" data-rv data-rv-d="2">
+          <img src="assets/graduation-decor.jpg" width="1280" height="803" loading="lazy" decoding="async"
+               alt="تجهيزات حفل التخرّج: بالونات سوداء وذهبية وسجادة حمراء على الملعب.">
+          <figcaption>تجهيزات حفل التخرّج على الملعب</figcaption>
+        </figure>
+
+        <figure class="tile tile--band" data-rv>
+          <img src="assets/brand-banner.jpg" width="1280" height="474" loading="lazy" decoding="async"
+               alt="لافتة المدرسة الرسمية: مدارس سبل النهج الدولية، وشارة تدريس اللغة الألمانية لجميع المراحل.">
+          <figcaption>الهوية الرسمية للمدرسة</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT ============ -->
+  <section class="band-sec on-stone" id="visit" style="padding-block-start:0">
+    <div class="wrap">
+      <div class="visit">
+        <div data-rv>
+          <p class="eyebrow">Visit us</p>
+          <h2 class="h2">أوقات الدوام<br>والموقع</h2>
+
+          <ul class="hours" style="margin-top:clamp(1.5rem,4vw,2rem)">
+            <li><span class="d">الأحد – الخميس</span><span class="t">8:00 ص – 3:00 م</span></li>
+            <li class="is-shut"><span class="d">الجمعة</span><span class="t">مغلق</span></li>
+            <li><span class="d">السبت</span><span class="t">9:00 ص – 2:30 م</span></li>
+          </ul>
+
+          <p class="addr">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>عمّان، الأردن — يمكنكم زيارة المدرسة خلال أوقات الدوام، أو التنسيق لموعدٍ عبر واتساب.</span>
+          </p>
+
+          <a class="btn btn--ink" style="margin-top:1.4rem" href="https://maps.google.com/?cid=12439171208122867458" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 22 2l-9 19-2-8-8-2Z"/></svg>
+            الاتجاهات / Directions
+          </a>
+        </div>
+
+        <div class="mapbox" data-rv data-rv-d="1">
+          <iframe
+            src="https://maps.google.com/maps?q=32.0234672,35.8750663&amp;z=17&amp;hl=ar&amp;output=embed"
+            width="600" height="400" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="موقع مدارس سبل النهج الدولية على خرائط جوجل"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ENROL ============ -->
+  <section class="band-sec enrol" id="enrol">
+    <div class="wrap enrol__in" data-rv>
+      <p class="eyebrow">Enrolment</p>
+      <h2 class="h2" style="color:#fff">التسجيل مفتوح.<br>ابدأ بسؤال.</h2>
+      <p>
+        أرسل لنا اسم الطالب والمرحلة المطلوبة، ويتواصل معك فريق القبول لشرح الخطوات
+        وترتيب زيارةٍ للمدرسة.
+      </p>
+
+      <div class="enrol__acts">
+        <a class="btn btn--go" href="https://wa.me/96265358067" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.13c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.53-3.92-4.67-4.1-.14-.18-1.12-1.49-1.12-2.85s.71-2.02.96-2.3c.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.57.8 1.97.87 2.11.07.14.12.31.02.5-.1.18-.15.3-.29.46-.14.16-.3.36-.43.48-.14.14-.29.29-.13.57.16.27.72 1.19 1.55 1.93 1.07.95 1.97 1.25 2.25 1.39.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.22.61-.13.25.09 1.6.75 1.87.89.27.14.46.2.53.32.07.11.07.65-.17 1.33Z"/></svg>
+          استفسر عن التسجيل
+        </a>
+        <a class="btn btn--ghost" href="tel:+96265358067">
+          <span class="num" style="letter-spacing:.06em">+962 6 535 8067</span>
+        </a>
+      </div>
+
+      <p class="enrol__note">
+        <span>الردّ خلال أوقات الدوام الرسمية</span>
+        <span aria-hidden="true">·</span>
+        <span>الأحد – الخميس</span>
+      </p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__top">
+      <div>
+        <a class="mark" href="#top" style="margin-bottom:1.1rem">
+          <span class="crest" aria-hidden="true"><span>I.A.S</span></span>
+          <span class="mark__txt">
+            <span class="mark__ar">مدارس سبل النهج الدولية</span>
+            <span class="mark__en">International Approach Schools</span>
+          </span>
+        </a>
+        <nav class="ft__nav" aria-label="روابط سريعة">
+          <a href="#about">نبذة</a>
+          <a href="#programmes">المراحل والمسارات</a>
+          <a href="#campus">الحرم</a>
+          <a href="#visit">المواعيد</a>
+          <a href="#enrol">التسجيل</a>
+        </nav>
+      </div>
+
+      <address class="ft__contact" style="font-style:normal">
+        <a href="tel:+96265358067"><span class="num">+962 6 535 8067</span></a>
+        <a href="https://wa.me/96265358067" target="_blank" rel="noopener">واتساب — استفسر عن التسجيل</a>
+        <a href="https://maps.google.com/?cid=12439171208122867458" target="_blank" rel="noopener">عمّان، الأردن — الاتجاهات</a>
+      </address>
+    </div>
+
+    <div class="ft__btm">
+      <p>© <span class="num">2026</span> مدارس سبل النهج الدولية — جميع الحقوق محفوظة.</p>
+      <p class="demo">Demo by <a href="https://www.aro.solutions" target="_blank" rel="noopener">ARO Solutions</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/96265358067" target="_blank" rel="noopener" aria-label="راسلنا على واتساب">
+  <svg width="27" height="27" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.13c-.24.68-1.42 1.31-1.96 1.36-.5.05-.98.23-3.3-.69-2.77-1.09-4.53-3.92-4.67-4.1-.14-.18-1.12-1.49-1.12-2.85s.71-2.02.96-2.3c.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.57.8 1.97.87 2.11.07.14.12.31.02.5-.1.18-.15.3-.29.46-.14.16-.3.36-.43.48-.14.14-.29.29-.13.57.16.27.72 1.19 1.55 1.93 1.07.95 1.97 1.25 2.25 1.39.27.14.43.12.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.22.61-.13.25.09 1.6.75 1.87.89.27.14.46.2.53.32.07.11.07.65-.17 1.33Z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* --- scroll reveal --- */
+  var rv = document.querySelectorAll("[data-rv]");
+  if (reduce || !("IntersectionObserver" in window)) {
+    rv.forEach(function(el){ el.classList.add("is-in"); });
+    document.querySelectorAll(".tile").forEach(function(t){ t.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    rv.forEach(function(el){ io.observe(el); });
+
+    var ioT = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("is-in"); ioT.unobserve(e.target); }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".tile").forEach(function(t){ ioT.observe(t); });
+  }
+
+  /* --- header condense + floating whatsapp --- */
+  var hdr = document.getElementById("hdr");
+  var fab = document.getElementById("fab");
+  var px  = document.getElementById("pxImg");
+  var ticking = false;
+
+  function onFrame(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    hdr.classList.toggle("is-scrolled", y > 24);
+    if (fab) fab.classList.toggle("is-on", y > 420);
+
+    if (px && !reduce) {
+      var r = px.parentNode.getBoundingClientRect();
+      if (r.bottom > -80 && r.top < window.innerHeight + 80) {
+        var p = (r.top + r.height / 2 - window.innerHeight / 2) / window.innerHeight;
+        px.style.transform = "translate3d(0," + (p * -22).toFixed(2) + "px,0)";
+      }
+    }
+    ticking = false;
+  }
+  function onScroll(){
+    if (!ticking) { ticking = true; window.requestAnimationFrame(onFrame); }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll, { passive: true });
+  onFrame();
+
+  /* --- mobile drawer --- */
+  var burger = document.getElementById("burger");
+  var drawer = document.getElementById("drawer");
+  function setMenu(open){
+    document.body.classList.toggle("menu-open", open);
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "إغلاق القائمة" : "فتح القائمة");
+  }
+  burger.addEventListener("click", function(){
+    setMenu(!document.body.classList.contains("menu-open"));
+  });
+  drawer.addEventListener("click", function(e){
+    if (e.target.closest("a")) setMenu(false);
+  });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && document.body.classList.contains("menu-open")) setMenu(false);
+  });
+  window.addEventListener("resize", function(){
+    if (window.innerWidth >= 900 && document.body.classList.contains("menu-open")) setMenu(false);
+  }, { passive: true });
+})();
+</script>
+
+</body>
+</html>
